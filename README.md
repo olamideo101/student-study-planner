@@ -1,22 +1,18 @@
-# student-study-planner
-A web-based Student Assignment &amp; Study Planner created using Python, Flask, HTML, CSS, and SQLite.
-# Student Assignment & Study Planner
+# Student Study Planner
 
-This repository contains my software development project for a Student Assignment & Study Planner.
+A local Flask and SQLite web app with lavender styling. Features: registration, login, courses, assignments, deadlines, and progress dashboard.
 
-The application will allow college students to manage:
-- Courses
-- Assignments
-- Due dates
-- Priorities
-- Completed assignments
+## Run
 
-## Technologies
+1. Install Python 3.10+.
+2. `python -m pip install -r requirements.txt`
+3. `python app.py`
+4. Visit http://127.0.0.1:5000
 
-- Python
-- Flask
-- HTML
-- CSS
-- SQLite
+## Existing data
 
-The application will include a graphical user interface and a database connection.
+If upgrading an existing project, back up `planner.db` and place the backup copy in the same folder as `app.py`. Do not delete the database. Existing users must have Werkzeug-compatible hashed passwords.
+
+## Security
+
+For local classroom demonstration only. Before deployment, set a strong `SECRET_KEY`, disable debug mode, add CSRF protection, HTTPS, rate limiting, and stronger validation.
