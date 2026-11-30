@@ -7,7 +7,9 @@ A local Flask and SQLite web app with lavender styling. Features: registration, 
 1. Install Python 3.10+.
 2. `python -m pip install -r requirements.txt`
 3. `python app.py`
-4. Visit http://127.0.0.1:5000
+4. Visit ## Live Website
+
+[Launch Student Study Planner](https://student-study-planner-muq4.onrender.com/login)
 
 ## Existing data
 
